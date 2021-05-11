@@ -13,3 +13,16 @@ hub.plug({
   }]
 })
 ```
+
+# Custom renderer
+
+```javascript
+new Hub((components, props) => 
+  ReactDOM.render( 
+    HubComponent({ components, props, sorter: (a: string, b: string) => a.localeCompare(b) }), 
+      document.getElementById('main')
+  )
+)
+```
+
+
