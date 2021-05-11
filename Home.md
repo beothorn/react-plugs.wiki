@@ -4,7 +4,7 @@ Welcome to the react-plugs wiki!
 
 This will print some debugging:
 
-```
+```javascript
 hub.plug({
   name: "Debugger",
   inputs: [{
